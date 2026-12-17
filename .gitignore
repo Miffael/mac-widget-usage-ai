@@ -1,0 +1,12 @@
+.build/
+.swiftpm/
+*.xcodeproj
+xcuserdata/
+.DS_Store
+/dist/
+
+# Local agent and editor settings (personal paths), secrets
+.claude/
+.env
+.env.*
+*.local.json
